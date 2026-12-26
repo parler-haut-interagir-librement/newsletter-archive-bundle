@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=e82754fd456c1859928fa89ede441b1cec8e274b3de932b41adc27d89f62ade2 -->
+<!-- phil-dev source-sha256=eb3bb4a7d6001108a7955dd88be07045ed77ffdfdf49cec0b9c10064ab282e57 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,16 @@
 Tous les changements notables de `phil/newsletter-archive-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.5-alpha - 2026-12-26
+
+### Sécurité
+
+- Refuse `phil/social-cards` avant la 0.1.4-alpha, sa dernière version de sécurité, quand il est installé ; les
+  versions antérieures ne sont plus acceptées.
+- Exige `phil/newsletter-bundle` 0.9, qui refuse les listes d'un site sans `base_url` au lieu de faire mener leurs
+  messages à l'hôte du routeur ; les versions antérieures ne sont plus acceptées.
+- Exige `phil/markup` 0.6.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
 
 ## 0.1.4-alpha - 2026-12-22
 

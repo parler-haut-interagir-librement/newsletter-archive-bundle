@@ -27,8 +27,8 @@
         "ext-mbstring": "*",
         "ext-sodium": "*",
         "doctrine/dbal": "^4.6",
-        "phil/markup": "^0.5@dev",
-        "phil/newsletter-bundle": "^0.8.1@dev",
+        "phil/markup": "^0.6@dev",
+        "phil/newsletter-bundle": "^0.9@dev",
         "phil/slug": "^0.1@dev",
         "psr/clock": "^1.0",
         "symfony/config": "^8.2",
@@ -59,6 +59,9 @@
         "symfony/translation": "^8.2",
         "symfony/twig-bundle": "^8.2",
         "symfony/yaml": "^8.2"
+    },
+    "conflict": {
+        "phil/social-cards": "<0.1.4"
     },
     "suggest": {
         "doctrine/orm": "To add the archive's tables to the schema the ORM generates, with ArchiveSchemaListener",

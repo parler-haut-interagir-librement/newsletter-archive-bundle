@@ -6,6 +6,16 @@ All notable changes to `phil/newsletter-archive-bundle` will be documented in th
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.5-alpha - 2026-12-26
+
+### Security
+
+- Refuses `phil/social-cards` before 0.1.4-alpha, its latest security release, when installed; earlier versions are no
+  longer accepted.
+- Requires `phil/newsletter-bundle` 0.9, which refuses the lists of a site without a `base_url` instead of linking their
+  messages to the host of the router; earlier versions are no longer accepted.
+- Requires `phil/markup` 0.6.0-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.1.4-alpha - 2026-12-22
 
 ### Changed
