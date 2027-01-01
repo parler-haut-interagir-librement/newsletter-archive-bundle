@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=cdb5efda32f334194a3882eabb55530bbb98220c46b370ee2161fc06088779b3 -->
+<!-- phil-dev source-sha256=4e62041f3974bd466aa69ee240872ee5659e9e91d6ae91c913fc0f4f24ca1596 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `phil/newsletter-archive-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.7-alpha - 2027-01-01
+
+### Sécurité
+
+- Exige `phil/newsletter-bundle` 0.11.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées. Exécutez sa migration, qui ajoute des colonnes et des index.
+
+### Corrigé
+
+- Un numéro de page trop grand pour un entier dans l'adresse, `?page=99999999999999999999`, se lit de nouveau comme la
+  page la plus lointaine : le Serializer de Symfony 8.2.3 le refuse, et la première page s'affichait.
 
 ## 0.1.6-alpha - 2026-12-29
 
